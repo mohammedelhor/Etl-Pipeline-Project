@@ -1,0 +1,21 @@
+2026-05-21 17:06:10,408 - INFO - Pipeline started
+2026-05-21 17:06:10,408 - INFO - Extracting data
+2026-05-21 17:06:10,423 - INFO - Transforming data
+2026-05-21 17:06:10,439 - INFO - Saving Parquet
+2026-05-21 17:06:10,480 - INFO - Loading to BigQuery
+2026-05-21 17:06:12,407 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-21 17:06:18,598 - INFO - Pipeline completed successfully
+2026-05-21 17:48:33,875 - INFO - Pipeline started
+2026-05-21 17:48:33,876 - INFO - Extracting data
+2026-05-21 17:48:33,895 - INFO - Transforming data
+2026-05-21 17:48:33,914 - INFO - Saving Parquet
+2026-05-21 17:48:34,002 - INFO - Loading to BigQuery
+2026-05-21 17:48:36,261 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-21 17:48:43,647 - INFO - Pipeline completed successfully
+2026-05-21 17:51:44,267 - INFO - Pipeline started
+2026-05-21 17:51:44,267 - INFO - Extracting data
+2026-05-21 17:51:44,282 - INFO - Transforming data
+2026-05-21 17:51:44,296 - INFO - Saving Parquet
+2026-05-21 17:51:44,340 - INFO - Loading to BigQuery
+2026-05-21 17:51:46,229 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-21 17:51:53,263 - INFO - Pipeline completed successfully
