@@ -19,3 +19,27 @@
 2026-05-21 17:51:44,340 - INFO - Loading to BigQuery
 2026-05-21 17:51:46,229 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
 2026-05-21 17:51:53,263 - INFO - Pipeline completed successfully
+2026-05-21 21:30:18,037 - INFO - Pipeline started
+2026-05-21 21:30:18,037 - INFO - Extracting data
+2026-05-21 21:30:18,065 - INFO - Transforming data
+2026-05-21 21:30:18,088 - INFO - Saving Parquet
+2026-05-21 21:30:18,179 - INFO - Loading to BigQuery
+2026-05-21 21:30:21,616 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-21 21:30:26,794 - INFO - Pipeline completed successfully
+2026-05-22 14:29:54,720 - INFO - Pipeline started
+2026-05-22 14:29:54,721 - INFO - Extracting data
+2026-05-22 14:29:54,756 - INFO - Transforming data
+2026-05-22 14:29:54,779 - INFO - Saving Parquet
+2026-05-22 14:29:55,145 - INFO - Loading to BigQuery
+2026-05-22 14:30:01,057 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-22 14:30:06,356 - INFO - Pipeline completed successfully
+2026-05-22 15:09:31,870 - INFO - Pipeline started
+2026-05-22 15:09:31,871 - INFO - Extracting data
+2026-05-22 15:09:31,873 - ERROR - Pipeline failed: No columns to parse from file
+2026-05-22 17:10:26,676 - INFO - Pipeline started
+2026-05-22 17:10:26,676 - INFO - Extracting data
+2026-05-22 17:10:26,683 - INFO - Transforming data
+2026-05-22 17:10:26,694 - INFO - Saving Parquet
+2026-05-22 17:10:26,755 - INFO - Loading to BigQuery
+2026-05-22 17:10:28,690 - WARNING - No project ID could be determined. Consider running `gcloud config set project` or setting the GOOGLE_CLOUD_PROJECT environment variable
+2026-05-22 17:10:34,390 - INFO - Pipeline completed successfully

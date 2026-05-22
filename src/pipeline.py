@@ -1,45 +1,28 @@
-import logging
+from src.logger import logger
 from src.extract import extract_data
-from src.transform import transform_data, check_data_quality
-from src.load import load_to_parquet, load_to_bigquery
-
-# ------------------------
-# Logging Setup
-# ------------------------
-logging.basicConfig(
-    filename="logs/pipeline.log",
-    level=logging.INFO,
-    format="%(asctime)s - %(levelname)s - %(message)s"
-)
+from src.transform import transform_data
+from src.load import save_parquet
+from src.validate import validate_data
+from src.monitor import write_status
 
 def run_pipeline():
+    write_status("SUCCESS", "Pipeline completed successfully")
+    # اذا حدث خطأ في اي خطوه اكتب e
+    write_status("FAILED", str("e"))
+    logger.info(" Pipeline started")
 
-    try:
-        logging.info("Pipeline started")
+    df = extract_data("data/raw/healthcare-dataset-stroke-data.csv")
+    logger.info(f"Data loaded: {df.shape}")
 
-        raw_path = "data/raw/stroke_data.csv"
-        parquet_path = "data/processed/clean_data.parquet"
+    validate_data(df)
 
-        logging.info("Extracting data")
-        df = extract_data(raw_path)
+    cleaned_df = transform_data(df)
+    logger.info(f"Data cleaned: {cleaned_df.shape}")
 
-        logging.info("Transforming data")
-        df = transform_data(df)
+    save_parquet(cleaned_df, "data/processed/clean_data.parquet")
+    logger.info(" Data saved successfully")
 
-        check_data_quality(df)
-
-        logging.info("Saving Parquet")
-        load_to_parquet(df, parquet_path)
-
-        logging.info("Loading to BigQuery")
-        load_to_bigquery(df)
-
-        logging.info("Pipeline completed successfully")
-
-    except Exception as e:
-        logging.error(f"Pipeline failed: {str(e)}")
-        raise
-
+    logger.info(" Pipeline finished successfully")
 
 if __name__ == "__main__":
     run_pipeline()
